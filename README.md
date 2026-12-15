@@ -107,6 +107,15 @@ Add screenshots of:
 
 SONAM WAYKOS
 
-GitHub: YOUR_GITHUB_PROFILE_LINK
+GitHub:[ YOUR_GITHUB_PROFILE_LINK](https://github.com/Sonam202)
 
-LinkedIn: YOUR_LINKEDIN_PROFILE_LINK
+LinkedIn: [YOUR_LINKEDIN_PROFILE_LINK](https://www.linkedin.com/in/sonam-waykos-34093a292/)
+
+### 1. Chatbot Homepage
+![Chatbot Homepage](screenshots/chatbot_homepage.png)
+
+### 2. PDF Upload
+![PDF Upload](screenshots/pdf_upload.png)
+
+### 3. Chatbot Answer
+![Chatbot Answer](screenshots/chatbot_answer.png)
